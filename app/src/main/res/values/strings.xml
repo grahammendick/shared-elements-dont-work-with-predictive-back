@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Shared elements predictive back</string>
+    <string name="title_source">Source Fragment</string>
+    <string name="instructions_source">Tap the image to navigate to the destination fragment.</string>
+    <string name="title_destination">Destination Fragment</string>
+    <string name="instructions_destination">Start a predictive back gesture and hold it partway. The image doesn\'t move while you drag.</string>
+    <string name="android_logo_description">Android logo</string>
+</resources>
